@@ -1,0 +1,23 @@
+{
+  "name": "pixel-brick-blaster",
+  "private": true,
+  "packageManager": "pnpm@10.30.3",
+  "engines": {
+    "node": ">=22"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  },
+  "scripts": {
+    "dev": "pnpm --filter @pixel-brick-blaster/web dev",
+    "build": "pnpm --filter @pixel-brick-blaster/web build",
+    "preview": "pnpm --filter @pixel-brick-blaster/web preview",
+    "typecheck": "pnpm --filter @pixel-brick-blaster/web exec tsc -b",
+    "test": "pnpm --filter @pixel-brick-blaster/web test"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
